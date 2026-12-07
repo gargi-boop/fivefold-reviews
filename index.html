@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Markup reviews | Fivefold</title>
+<meta name="robots" content="noindex">
+<style>
+:root{--ink:#1c1d22;--mute:#666b78;--line:#e4e6eb;--bg:#f6f7f9;--brand:#3d3ad6;--star:#f5a300}
+*{box-sizing:border-box}
+body{margin:0;font:16px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--bg)}
+a{color:var(--brand);text-decoration:none}
+.top{background:#fff;border-bottom:1px solid var(--line)}
+.top .in{max-width:980px;margin:0 auto;padding:14px 20px;display:flex;align-items:center;gap:20px}
+.logo{font-weight:800;font-size:22px;letter-spacing:-.5px;color:var(--brand)}
+.logo span{color:var(--star)}
+.search{flex:1;border:1px solid var(--line);border-radius:999px;padding:9px 16px;color:var(--mute);font-size:14px;background:var(--bg)}
+.nav{display:flex;gap:18px;font-size:14px;color:var(--mute)}
+.wrap{max-width:980px;margin:0 auto;padding:28px 20px 60px;display:grid;grid-template-columns:1fr 300px;gap:28px}
+.biz{background:#fff;border:1px solid var(--line);border-radius:14px;padding:26px;display:flex;gap:20px;align-items:center;grid-column:1/-1}
+.avatar{width:84px;height:84px;border-radius:18px;background:var(--ink);color:#fff;display:grid;place-items:center;font-weight:800;font-size:34px}
+.biz h1{margin:0 0 4px;font-size:30px;letter-spacing:-.5px}
+.cat{color:var(--mute);font-size:14px}
+.sum{display:flex;align-items:center;gap:10px;margin-top:10px}
+.score{font-size:22px;font-weight:700}
+.stars{color:var(--star);font-size:20px;letter-spacing:2px}
+.stars i{color:#d5d8de;font-style:normal}
+.count{color:var(--mute);font-size:14px}
+.btn{margin-left:auto;background:var(--brand);color:#fff;border-radius:10px;padding:11px 18px;font-weight:600;font-size:14px;white-space:nowrap}
+h2{font-size:19px;margin:0 0 14px}
+.review{background:#fff;border:1px solid var(--line);border-radius:14px;padding:20px;margin-bottom:14px}
+.who{display:flex;align-items:center;gap:12px;margin-bottom:8px}
+.pic{width:40px;height:40px;border-radius:50%;background:#e9e8ff;color:var(--brand);display:grid;place-items:center;font-weight:700}
+.name{font-weight:600}
+.meta{color:var(--mute);font-size:13px}
+.review h3{margin:8px 0 4px;font-size:16px}
+.review p{margin:0;color:#33363f}
+.side{background:#fff;border:1px solid var(--line);border-radius:14px;padding:20px;align-self:start;font-size:14px}
+.side h2{font-size:16px}
+.bar{display:flex;align-items:center;gap:8px;margin:6px 0;color:var(--mute)}
+.bar div{flex:1;height:8px;border-radius:99px;background:var(--line);overflow:hidden}
+.bar div b{display:block;height:100%;background:var(--star)}
+.side dl{margin:16px 0 0;display:grid;gap:8px}
+.side dt{color:var(--mute);font-size:12px;text-transform:uppercase;letter-spacing:.5px}
+.side dd{margin:0}
+footer{max-width:980px;margin:0 auto;padding:0 20px 40px;color:var(--mute);font-size:12px}
+@media(max-width:760px){.wrap{grid-template-columns:1fr}.nav,.search{display:none}.biz{flex-wrap:wrap}.btn{margin-left:0}}
+</style>
+</head>
+<body>
+<header class="top"><div class="in">
+  <div class="logo">five<span>fold</span></div>
+  <div class="search">Search for a business or category</div>
+  <nav class="nav"><span>Categories</span><span>For businesses</span><span>Log in</span></nav>
+</div></header>
+
+<main class="wrap">
+  <section class="biz">
+    <div class="avatar">M</div>
+    <div>
+      <h1>Markup</h1>
+      <div class="cat">Website templates for salons, dentists and dog groomers</div>
+      <div class="sum" id="rating-summary">
+        <span class="score" id="rating">4.8</span>
+        <span class="stars" aria-label="4.8 out of 5">★★★★★</span>
+        <span class="count" id="review-count">4 reviews</span>
+      </div>
+    </div>
+    <a class="btn" href="#reviews">Write a review</a>
+  </section>
+
+  <section id="reviews">
+    <h2>Reviews</h2>
+    <!-- newest first -->
+
+    <article class="review" data-rating="5">
+      <div class="who"><div class="pic">D</div><div><div class="name">Dana R.</div><div class="meta">Salon owner · November 29, 2026</div></div></div>
+      <div class="stars" aria-label="5 out of 5">★★★★★</div>
+      <h3>Had my salon site live in a weekend</h3>
+      <p>I bought the salon template on a Friday and my new site was up by Sunday night. The booking button was already where clients expect it, so I only had to swap in my photos and prices.</p>
+    </article>
+
+    <article class="review" data-rating="5">
+      <div class="who"><div class="pic">P</div><div><div class="name">Priya S.</div><div class="meta">Dental practice manager · November 21, 2026</div></div></div>
+      <div class="stars" aria-label="5 out of 5">★★★★★</div>
+      <h3>Looks like we paid an agency</h3>
+      <p>Patients keep telling us the new site is easy to use on their phones. For $79 it looks far more expensive than it was, and the insurance and new patient pages were already laid out.</p>
+    </article>
+
+    <article class="review" data-rating="4">
+      <div class="who"><div class="pic">T</div><div><div class="name">Tom H.</div><div class="meta">Dog groomer · November 12, 2026</div></div></div>
+      <div class="stars" aria-label="4 out of 5">★★★★<i>★</i></div>
+      <h3>Great template, setup guide could be longer</h3>
+      <p>The grooming template is lovely and my before and after gallery finally looks good. I got a bit stuck connecting my domain and would have liked a few more steps in the guide.</p>
+    </article>
+
+    <article class="review" data-rating="5">
+      <div class="who"><div class="pic">L</div><div><div class="name">Lena M.</div><div class="meta">Salon owner · November 3, 2026</div></div></div>
+      <div class="stars" aria-label="5 out of 5">★★★★★</div>
+      <h3>Mark answered my question the same day</h3>
+      <p>I emailed asking how to add a second location and had a clear answer within a few hours. The template itself is clean and my stylists actually like their profile pages.</p>
+    </article>
+  </section>
+
+  <aside class="side">
+    <h2>Rating breakdown</h2>
+    <div class="bar">5 <div><b style="width:75%"></b></div> 3</div>
+    <div class="bar">4 <div><b style="width:25%"></b></div> 1</div>
+    <div class="bar">3 <div><b style="width:0"></b></div> 0</div>
+    <div class="bar">2 <div><b style="width:0"></b></div> 0</div>
+    <div class="bar">1 <div><b style="width:0"></b></div> 0</div>
+    <dl>
+      <dt>About</dt><dd>One-person studio making $79 website templates for local service businesses.</dd>
+      <dt>Category</dt><dd>Web design and templates</dd>
+    </dl>
+  </aside>
+</main>
+
+<footer>Fivefold and Markup are fictional. This is a demo page made for TinyFish's 12 Days of Agents.</footer>
+</body>
+</html>
